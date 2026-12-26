@@ -1,0 +1,9 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+run_steps.py count-streamed: UnstreamableAssetsError: 11 assets have no blob on S3, so they cannot be streamed: ['j1620210707_epoch_12.zarr', 'j1620210707_epoch_2.zarr', 'j1620210706_epoch_4.zarr', 'j1620210707_epoch_10.zarr', 'j1620210706_epoch_6.zarr', 'j1620210707_epoch_2_july_events.zarr', 'j1620210707_epoch_4.zarr', 'j1620210707_epoch_4_july_events.zarr', 'j1620210707_epoch_6.zarr', 'j16_fig_data_zarr.zarr', 'j1620210708_epoch_2.zarr']
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
